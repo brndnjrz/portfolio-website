@@ -21,17 +21,10 @@ import tailwind from "./tech/tailwind.png";
 import typescript from "./tech/typescript.png";
 import threejs from "./tech/threejs.svg";
 
-import meta from "./company/meta.png";
-import shopify from "./company/shopify.png";
-import starbucks from "./company/starbucks.png";
-import tesla from "./company/tesla.png";
 import appleLogo from "./company/appleLogo.png"   // added appleLogo.png image to assets folder 
 import arEdu from "./company/arEdu.png"
 
-import carrent from "./carrent.png";
 import portfolioWebsite from "./portfolioWebsite.png"
-import jobit from "./jobit.png";
-import tripguide from "./tripguide.png";
 import techDashboard from "./techDashboard.png"
 import vsCodeExt from "./vsCodeExt.png"
 
@@ -57,16 +50,9 @@ export {
   tailwind,
   typescript,
   threejs,
-  meta,
-  shopify,
-  starbucks,
-  tesla,
   appleLogo,    // added apple image 
   arEdu,
-  carrent,
   portfolioWebsite,
-  jobit,
   techDashboard,
   vsCodeExt,
-  tripguide,
 };

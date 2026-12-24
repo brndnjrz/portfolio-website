@@ -1,15 +1,18 @@
 import React, { useRef, useState } from "react";
-import { motion } from "framer-motion";
+import { motion, useInView } from "framer-motion";
 import emailjs from "@emailjs/browser";
 
 import { styles } from "../styles";
-// import { EarthCanvas } from "./canvas";
 import { SpaceStationCanvas } from "./canvas";
 import { SectionWrapper } from "../hoc";
 import { slideIn } from "../utils/motion";
 
 const Contact = () => {
   const formRef = useRef();
+  // Defer mounting the 3D canvas (and downloading the model) until the
+  // section is within 300px of the viewport. Stays mounted once loaded.
+  const containerRef = useRef(null);
+  const showCanvas = useInView(containerRef, { once: true, margin: "300px 0px" });
   const [form, setForm] = useState({
     name: "",
     email: "",
@@ -72,6 +75,7 @@ const Contact = () => {
   return (
     // This adjust site according to large and small devices 
     <div
+      ref={containerRef}
       className={`xl:mt-12 flex xl:flex-row flex-col-reverse gap-10 overflow-hidden`}
     >
       {/* Adds animation by letting it slide in from the left side */}
@@ -137,7 +141,7 @@ const Contact = () => {
         variants={slideIn("right", "tween", 0.2, 1)}
         className='xl:flex-1 xl:h-auto md:h-[550px] h-[350px]'
       >
-        <SpaceStationCanvas />
+        {showCanvas && <SpaceStationCanvas />}
       </motion.div>
     </div>
   );
