@@ -6,8 +6,7 @@ import CanvasLoader from "../Loader";
 
 // loads a 3D earth model using useGLTF
 const SpaceStation = () => {
-  // const earth = useGLTF("./planet/scene.gltf");
-  const spaceStation = useGLTF("./space_station_3/scene.gltf");
+  const spaceStation = useGLTF("./space_station_3/scene.glb");
 
   // primitive component is special element that allows you to add raw Three.js objects
   return (

@@ -16,18 +16,11 @@ import {
     git,
     figma,
     docker,
-    meta,
-    starbucks,
-    tesla,
     appleLogo,
     arEdu,
-    shopify,
-    carrent,
     portfolioWebsite,
-    jobit,
     techDashboard,
     vsCodeExt,
-    tripguide,
     threejs,
   } from "../assets";
   
@@ -221,7 +214,6 @@ import {
           color: "pink-text-gradient",
         },
       ],
-      // image: carrent,
       image: portfolioWebsite,    // added my portfolio website
       source_code_link: "https://github.com/brndnjrz/portfolio-website",
     },

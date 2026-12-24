@@ -6,8 +6,7 @@ import CanvasLoader from "../Loader";
 
 const Cars = ({ isMobile }) => {
   // imports 3d model from public folder; will have to go back and change it 
-  // const computer = useGLTF('./desktop_pc/scene.gltfm');
-  const car = useGLTF('./2021_czinger_21c/scene.gltf');
+  const car = useGLTF('./2021_czinger_21c/scene.glb');
 
   return (
     <mesh>
