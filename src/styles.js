@@ -1,18 +1,26 @@
-// Tailwind utility sytles for the hero text
+// Shared Tailwind class strings for the redesign
 const styles = {
-    paddingX: "sm:px-16 px-6",
-    paddingY: "sm:py-16 py-6",
-    padding: "sm:px-16 px-6 sm:py-16 py-10",
-  
-    heroHeadText:
-      "font-black text-[#435278] lg:text-[80px] sm:text-[60px] xs:text-[50px] text-[40px] lg:leading-[98px] mt-2",
-    heroSubText:
-      "text-[#dfd9ff] font-medium lg:text-[30px] sm:text-[26px] xs:text-[20px] text-[16px] lg:leading-[40px]",
-  
-    sectionHeadText:
-      "text-white font-black md:text-[60px] sm:text-[50px] xs:text-[40px] text-[30px]",
-    sectionSubText:
-      "sm:text-[18px] text-[14px] text-secondary uppercase tracking-wider",
-  };
-  
-  export { styles };
+  focusRing:
+    "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent",
+
+  // Pill buttons (light surfaces)
+  pillPrimary:
+    "inline-flex items-center gap-3 rounded-full bg-white px-6 py-3.5 text-[15px] font-semibold text-ink shadow-[0_10px_30px_-12px_rgba(17,17,20,0.35)] transition duration-300 hover:-translate-y-0.5 hover:shadow-[0_16px_36px_-14px_rgba(17,17,20,0.45)]",
+  pillOutline:
+    "inline-flex items-center gap-2 rounded-full border border-ink/25 px-6 py-3.5 text-[15px] font-semibold text-ink transition duration-300 hover:border-ink hover:bg-ink hover:text-white",
+
+  // Pill buttons (dark surfaces)
+  pillOutlineDark:
+    "inline-flex items-center gap-2 rounded-full border border-white/30 px-6 py-3.5 text-[15px] font-semibold text-white transition duration-300 hover:border-white hover:bg-white hover:text-ink",
+
+  // Small uppercase section labels
+  eyebrow:
+    "inline-flex items-center rounded-full border border-accent/20 bg-accent/10 px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-accent",
+  eyebrowDark:
+    "inline-flex items-center rounded-full border border-accent/40 bg-accent-deep px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.14em] text-accent-soft",
+
+  // Tags / chips
+  chip: "inline-flex items-center rounded-full border border-ink/15 px-3 py-1 text-[13px] font-medium text-ink-muted",
+};
+
+export { styles };

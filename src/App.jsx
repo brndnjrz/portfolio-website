@@ -1,29 +1,45 @@
-import { BrowserRouter } from "react-router-dom";
+import {
+  About,
+  Closing,
+  Contact,
+  Experience,
+  Footer,
+  Hero,
+  MotionPreferences,
+  Navbar,
+  Works,
+} from "./components";
 
-import { About, Contact, Experience, Feedbacks, Hero, Navbar, Tech, Works, StarsCanvas } from "./components";
+// Rounded "window" frame around the page on md+ screens. It's a fixed overlay whose
+// huge box-shadow paints the margin, so the page scrolls natively underneath it.
+const PageFrame = () => (
+  <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-50 hidden md:block">
+    <div className="absolute inset-frame rounded-frame shadow-[0_0_0_100vmax_#151a20] ring-1 ring-white/10" />
+  </div>
+);
 
 const App = () => {
   return (
-    <BrowserRouter>
-      <div className='relative z-0 bg-primary'>
-        {/* bg-hero-pattern controls the background and uses src/assets/herobg.png */}
-        {/* To change this background go to tailwind.config.js */}
-        <div className='bg-hero-pattern bg-cover bg-no-repeat bg-center'>
-          <Navbar />
-          <Hero />
-        </div>
+    <MotionPreferences>
+      <a
+        href="#main"
+        className="sr-only z-[60] rounded-full bg-ink px-4 py-2 text-white focus:not-sr-only focus:fixed focus:left-6 focus:top-6"
+      >
+        Skip to content
+      </a>
+      <Navbar />
+      <main id="main" className="relative bg-mist">
+        <Hero />
         <About />
         <Experience />
-        {/* <Tech /> */}
         <Works />
-        {/* <Feedbacks /> */}
-        <div className='relative z-0'>
-          <Contact />
-          <StarsCanvas />
-        </div>
-      </div>
-    </BrowserRouter>
+        <Closing />
+        <Contact />
+      </main>
+      <Footer />
+      <PageFrame />
+    </MotionPreferences>
   );
-}
+};
 
 export default App;
